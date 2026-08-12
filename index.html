@@ -69,7 +69,7 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header" id="site-header">
@@ -93,14 +93,14 @@
   </header>
 
   <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="hero-title">
+    <section class="hero" id="about" aria-labelledby="hero-title">
       <div class="hero-pattern" aria-hidden="true">
         <span></span><span></span><span></span><span></span><span></span><span></span>
       </div>
       <div class="container hero-layout">
         <div class="portrait-wrap reveal">
           <div class="portrait-frame">
-            <img src="assets/portrait.webp" width="640" height="800" alt="Portrait of Xu Liu">
+            <img src="assets/portrait.webp" width="520" height="720" alt="Portrait of Xu Liu">
             <span class="portrait-corner" aria-hidden="true"></span>
           </div>
           <p class="portrait-note"><span aria-hidden="true"></span> Based in Shenzhen, China</p>
@@ -111,6 +111,13 @@
           <h1 id="hero-title">Xu Liu</h1>
           <p class="hero-role">Postdoctoral Researcher</p>
           <p class="hero-statement">I build passive wireless systems that turn metamaterials into battery-free sensors and communication devices.</p>
+          <div class="hero-about" aria-label="About Xu Liu">
+            <p class="section-index">01 · About</p>
+            <div class="hero-about-copy">
+              <p>I am a postdoctoral researcher at Peking University in Shenzhen. I received my Ph.D. in Signal and Information Processing from Peking University, advised by Prof. Lingyang Song.</p>
+              <p>My work connects customized split-ring resonator tags, communication and signal-processing algorithms, and USRP-based prototypes for temperature, humidity, and deformation sensing.</p>
+            </div>
+          </div>
           <div class="hero-actions" aria-label="Profile links">
             <a class="button button-primary" href="https://scholar.google.com/citations?user=CZgp9loAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">
               Google Scholar <span aria-hidden="true">↗</span>
@@ -125,32 +132,7 @@
           </div>
         </div>
       </div>
-      <a class="scroll-cue" href="#about" aria-label="Continue to about section"><span></span>Explore</a>
-    </section>
-
-    <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <header class="section-heading reveal">
-          <p class="section-index">01 · About</p>
-          <h2 id="about-title">Passive intelligence, from materials to systems.</h2>
-        </header>
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <p class="lead-copy">I am a postdoctoral researcher at Peking University in Shenzhen. My research focuses on metamaterial-aided passive wireless sensing and communication, with the goal of giving battery-free objects useful sensing and connectivity.</p>
-            <p>I received my Ph.D. in Signal and Information Processing from Peking University, advised by Prof. Lingyang Song. I previously earned a B.S. in Theoretical and Applied Mechanics and a dual degree in Computer Science and Technology, also from Peking University.</p>
-            <p>My work connects customized split-ring resonator tags, communication and signal-processing algorithms, and USRP-based prototypes. The resulting systems have demonstrated temperature, humidity, and deformation sensing over meter-scale links.</p>
-          </div>
-          <aside class="focus-panel reveal" aria-label="Current research focus">
-            <p class="panel-label">Current focus</p>
-            <ul>
-              <li><span>01</span>Metamaterial-aided passive sensing</li>
-              <li><span>02</span>Meta-backscatter and ambient IoT</li>
-              <li><span>03</span>Integrated sensing and communication</li>
-              <li><span>04</span>Wireless localization and SLAM</li>
-            </ul>
-          </aside>
-        </div>
-      </div>
+      <a class="scroll-cue" href="#research" aria-label="Continue to research section"><span></span>Research</a>
     </section>
 
     <section class="section research-section" id="research" aria-labelledby="research-title">

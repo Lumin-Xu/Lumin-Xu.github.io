@@ -1308,12 +1308,6 @@ summary:focus-visible {
   gap: 40px;
 }
 
-.archive-content section:last-child {
-  grid-column: 1 / -1;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-}
-
 .archive-content h3 {
   margin: 22px 0 16px;
   color: var(--navy);
@@ -1746,7 +1740,6 @@ summary:focus-visible {
   .publication-copy h3 { font-size: 18px; }
 
   .archive-content { grid-template-columns: 1fr; }
-  .archive-content section:last-child { grid-column: auto; }
 
   .experience-grid { grid-template-columns: 1fr; }
   .experience-card-wide { grid-column: auto; }

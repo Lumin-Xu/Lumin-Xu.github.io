@@ -1,6 +1,19 @@
 (function () {
   "use strict";
 
+  // Public Umami website ID. Leave empty to disable analytics.
+  var umamiWebsiteId = "9730377d-ecb4-4cbd-9528-0d19d1376975";
+  if (umamiWebsiteId && location.hostname === "xuliu.luminx.cn") {
+    var tracker = document.createElement("script");
+    tracker.async = true;
+    tracker.src = "https://cloud.umami.is/script.js";
+    tracker.dataset.websiteId = umamiWebsiteId;
+    tracker.dataset.excludeSearch = "true";
+    tracker.dataset.excludeHash = "true";
+    tracker.dataset.doNotTrack = "true";
+    document.head.appendChild(tracker);
+  }
+
   var header = document.getElementById("site-header");
   var toggle = document.querySelector(".nav-toggle");
   var menu = document.getElementById("primary-menu");

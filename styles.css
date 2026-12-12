@@ -1454,6 +1454,16 @@ summary:focus-visible {
   font-size: 16px;
 }
 
+.tutorial-grid {
+  max-width: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tutorial-grid > div {
+  scroll-margin-top: 54px;
+  text-wrap: balance;
+}
+
 .service-card {
   color: var(--white);
   border-color: var(--amber);

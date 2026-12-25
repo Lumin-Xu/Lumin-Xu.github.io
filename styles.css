@@ -1330,6 +1330,10 @@ summary:focus-visible {
 
 .archive-content li strong { color: var(--ink); }
 
+.archive-content li strong,
+.archive-content li a,
+.archive-content .citation-field { white-space: nowrap; }
+
 .experience-section {
   border-top: 1px solid var(--line);
   background: var(--paper-deep);
